@@ -45,7 +45,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--accent-primary)}
 /* ---------- Barra superior ---------- */
 .topbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem;padding:.8rem 1.25rem;
   background:color-mix(in srgb,var(--bg-main) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);transition:var(--t)}
-.topbar::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent-primary),var(--accent-kanji) 55%,var(--accent-furigana))}
+.topbar::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--accent-primary)}
 .brand{margin:0;display:flex;align-items:center;gap:.6rem;font-size:1.15rem;font-weight:700;letter-spacing:.02em}
 .brand::before{content:"日";display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:7px;background:linear-gradient(135deg,var(--accent-primary),var(--primary-dark));color:#fff;font-size:1.05rem;box-shadow:0 0 14px var(--primary-line)}
 #nav{display:flex;flex-wrap:wrap;gap:.35rem;flex:1}
@@ -186,3 +186,19 @@ legend{color:var(--accent-furigana);font-weight:700;padding:0 .5rem}
 
 @media (max-width:600px){.kanji{font-size:3.8rem}.reading .text{font-size:1.25rem}#nav button{padding:.35rem .7rem}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.card:hover,.phrase:hover,.btn:hover,.opt:hover:not(:disabled),.theme-toggle:hover,.audio-btn:hover:not(:disabled){transform:none}}
+
+/* ---------- Móvil: header en dos filas, nav deslizable ---------- */
+@media (max-width:768px){
+  .topbar{gap:.5rem .75rem;padding:.65rem 1rem .55rem}
+  .brand{order:1;gap:.45rem;font-size:.95rem}
+  .brand::before{width:1.7rem;height:1.7rem;font-size:.95rem}
+  .block-filter{order:2;margin-left:auto;gap:.35rem;font-size:.8rem}
+  .block-filter select{width:8rem;padding:.3rem .35rem;font-size:.8rem}
+  #nav{order:3;flex:0 0 100%;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  #nav::-webkit-scrollbar{display:none}
+  #nav button{flex:none;white-space:nowrap}
+  main{padding:1.25rem .9rem 76px}
+  h2{font-size:1.3rem;margin-bottom:.9rem}
+  .toolbar{padding:.55rem .8rem;gap:.5rem 1rem}
+  .theme-toggle{bottom:12px;right:12px;padding:6px 12px;font-size:.8rem}
+}
