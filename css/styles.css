@@ -1,0 +1,188 @@
+/* ===== Tema: Oscuro Suave (por defecto) ===== */
+:root{
+  color-scheme:dark;
+  --bg-main:#161e2e; --bg-card:#1f293d; --bg-elevated:#28354e; --border:#344361;
+  --text-main:#f1f5f9; --text-muted:#94a3b8;
+  --accent-kanji:#fbbf24; --accent-furigana:#38bdf8; --accent-primary:#fb7185; --accent-success:#34d399;
+  /* extras (categorías, sombras, texto sobre botón) */
+  --accent-violet:#a78bfa; --blk-1:#7dd3fc; --blk-2:#fcd34d; --blk-3:#fda4af;
+  --on-primary:#2a0a12; --shadow:rgba(0,0,0,.4); --kanji-glow:rgba(251,191,36,.35);
+  --radius:14px;
+  --t:background-color .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease,transform .2s ease,filter .2s ease;
+  /* derivadas: se recalculan solas al cambiar de tema */
+  --border-hi:color-mix(in srgb,var(--border) 65%,var(--text-muted));
+  --primary-dark:color-mix(in srgb,var(--accent-primary) 62%,#000);
+  --primary-soft:color-mix(in srgb,var(--accent-primary) 15%,transparent);
+  --primary-line:color-mix(in srgb,var(--accent-primary) 65%,transparent);
+  --success-soft:color-mix(in srgb,var(--accent-success) 15%,transparent);
+  --success-line:color-mix(in srgb,var(--accent-success) 70%,transparent);
+  --furi-soft:color-mix(in srgb,var(--accent-furigana) 14%,transparent);
+  --furi-line:color-mix(in srgb,var(--accent-furigana) 45%,transparent);
+  --kanji-soft:color-mix(in srgb,var(--accent-kanji) 16%,transparent);
+  --kanji-line:color-mix(in srgb,var(--accent-kanji) 45%,transparent);
+  --violet-soft:color-mix(in srgb,var(--accent-violet) 15%,transparent);
+  --violet-line:color-mix(in srgb,var(--accent-violet) 45%,transparent);
+}
+/* ===== Tema: Claro ===== */
+[data-theme="light"]{
+  color-scheme:light;
+  --bg-main:#f4f6fa; --bg-card:#ffffff; --bg-elevated:#eef2f7; --border:#dbe2ee;
+  --text-main:#1e293b; --text-muted:#64748b;
+  --accent-kanji:#d97706; --accent-furigana:#0284c7; --accent-primary:#e11d48; --accent-success:#059669;
+  --accent-violet:#7c3aed; --blk-1:#0369a1; --blk-2:#b45309; --blk-3:#be123c;
+  --on-primary:#ffffff; --shadow:rgba(30,41,59,.14); --kanji-glow:transparent;
+}
+
+*{box-sizing:border-box}
+body{margin:0;color:var(--text-main);font:16px/1.6 "Noto Sans JP",system-ui,sans-serif;background-color:var(--bg-main);
+  background-image:radial-gradient(900px 500px at 8% -10%,var(--primary-soft),transparent 60%),radial-gradient(900px 600px at 100% 0%,var(--furi-soft),transparent 60%);
+  background-attachment:fixed;transition:var(--t)}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent-furigana);outline-offset:2px}
+input[type=checkbox],input[type=radio]{accent-color:var(--accent-primary)}
+
+/* ---------- Barra superior ---------- */
+.topbar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem;padding:.8rem 1.25rem;
+  background:color-mix(in srgb,var(--bg-main) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);transition:var(--t)}
+.topbar::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--accent-primary),var(--accent-kanji) 55%,var(--accent-furigana))}
+.brand{margin:0;display:flex;align-items:center;gap:.6rem;font-size:1.15rem;font-weight:700;letter-spacing:.02em}
+.brand::before{content:"日";display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:7px;background:linear-gradient(135deg,var(--accent-primary),var(--primary-dark));color:#fff;font-size:1.05rem;box-shadow:0 0 14px var(--primary-line)}
+#nav{display:flex;flex-wrap:wrap;gap:.35rem;flex:1}
+#nav button{background:none;border:1px solid transparent;border-radius:999px;padding:.4rem .95rem;color:var(--text-muted);transition:var(--t)}
+#nav button:hover{color:var(--text-main);background:var(--bg-elevated)}
+#nav button.active{color:var(--accent-furigana);background:var(--furi-soft);border-color:var(--furi-line);font-weight:700}
+.block-filter{display:flex;align-items:center;gap:.5rem;color:var(--text-muted);font-size:.9rem}
+select{background:var(--bg-card);border:1px solid var(--border-hi);border-radius:8px;padding:.35rem .6rem;transition:var(--t)}
+select:hover{border-color:var(--accent-furigana)}
+
+main{max-width:1100px;margin:0 auto;padding:1.75rem 1.25rem 5rem}
+h2{margin:0 0 1.1rem;font-size:1.5rem;font-weight:700;display:flex;align-items:center;gap:.6rem}
+h2::before{content:"";width:5px;height:1.4rem;border-radius:3px;background:linear-gradient(var(--accent-primary),var(--accent-kanji))}
+h3{margin:.2rem 0 .4rem;font-size:1.1rem}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem 1.25rem;margin-bottom:1.4rem;padding:.65rem 1rem;color:var(--text-muted);background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius);transition:var(--t)}
+.toolbar label,.opts label{display:flex;align-items:center;gap:.45rem;cursor:pointer}
+.toolbar label:hover{color:var(--text-main)}
+.empty{color:var(--text-muted);padding:2rem 0}
+
+/* ---------- Tarjetas de kanji ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
+.card{position:relative;background:var(--bg-card);border:1px solid var(--border);border-top:3px solid var(--border-hi);border-radius:var(--radius);padding:1.1rem;display:flex;flex-direction:column;gap:.45rem;transition:var(--t)}
+.card:hover{transform:translateY(-3px);border-color:var(--border-hi);box-shadow:0 10px 28px var(--shadow),0 0 0 1px var(--furi-line),0 0 22px var(--furi-soft)}
+.card:has(.status-btn[data-s="repasar"]){border-top-color:var(--accent-primary);background:linear-gradient(180deg,var(--primary-soft),transparent 45%),var(--bg-card)}
+.card:has(.status-btn[data-s="aprendido"]){border-top-color:var(--accent-success);background:linear-gradient(180deg,var(--success-soft),transparent 45%),var(--bg-card)}
+.card.concealed{cursor:pointer}
+.kanji{font-size:4.8rem;line-height:1.15;text-align:center;font-weight:500;color:var(--accent-kanji);text-shadow:0 0 26px var(--kanji-glow);transition:var(--t)}
+.meaning{font-weight:700;text-align:center;font-size:1.05rem}
+.card p{margin:0;font-size:.92rem}
+.card p b{display:inline-block;min-width:3.1rem;text-align:center;margin-right:.4rem;padding:.02rem .6rem;border-radius:999px;font-size:.74rem;font-weight:700;transition:var(--t)}
+.card p:nth-of-type(1) b{color:var(--accent-furigana);background:var(--furi-soft);border:1px solid var(--furi-line)}
+.card p:nth-of-type(2) b{color:var(--accent-primary);background:var(--primary-soft);border:1px solid var(--primary-line)}
+.card p:nth-of-type(3) b{color:var(--text-muted);background:var(--bg-elevated);border:1px solid var(--border-hi)}
+.examples{margin:.35rem 0 0;padding:.6rem 0 0;border-top:1px dashed var(--border-hi);list-style:none;font-size:.88rem;color:var(--text-muted)}
+.examples li{padding:.1rem 0}
+.concealed .secret{color:transparent!important;background:var(--border);border-radius:5px;user-select:none}
+.concealed:hover .secret{background:var(--border-hi)}
+.status-btn{margin-top:auto;border:1px solid var(--border-hi);background:var(--bg-elevated);color:var(--text-muted);border-radius:999px;padding:.35rem .9rem;font-weight:700;transition:var(--t)}
+.status-btn:hover{filter:brightness(1.12)}
+.status-btn:active{transform:scale(.97)}
+.status-btn[data-s="repasar"]{border-color:var(--primary-line);color:var(--accent-kanji);background:linear-gradient(135deg,var(--kanji-soft),var(--primary-soft))}
+.status-btn[data-s="aprendido"]{border-color:var(--success-line);color:var(--accent-success);background:var(--success-soft)}
+
+/* ---------- Botones de audio (kanji) ---------- */
+.audio-btn{display:inline-grid;place-items:center;width:1.55rem;height:1.55rem;margin-left:.4rem;padding:0;vertical-align:middle;font-size:.72rem;line-height:1;
+  color:var(--accent-furigana);background:var(--bg-elevated);border:1px solid var(--border);border-radius:50%;transition:var(--t)}
+.audio-btn:hover:not(:disabled){border-color:var(--accent-furigana);background:var(--furi-soft);transform:scale(1.1)}
+.audio-btn:active:not(:disabled){transform:scale(.95)}
+.audio-btn:disabled{opacity:.45;cursor:not-allowed}
+.concealed .audio-btn{visibility:hidden;pointer-events:none}
+
+/* ---------- Insignias ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.55rem}
+.badge{display:inline-block;padding:.1rem .65rem;border:1px solid;border-radius:999px;font-size:.74rem;font-weight:700;line-height:1.6;transition:var(--t)}
+.badge.cat-particulas{color:var(--accent-furigana);background:var(--furi-soft);border-color:var(--furi-line)}
+.badge.cat-conjugaciones{color:var(--accent-kanji);background:var(--kanji-soft);border-color:var(--kanji-line)}
+.badge.cat-vocabulario{color:var(--accent-violet);background:var(--violet-soft);border-color:var(--violet-line)}
+.badge.cat-estructura{color:var(--accent-primary);background:var(--primary-soft);border-color:var(--primary-line)}
+.badge[class*="mod-"]{color:var(--text-muted);background:var(--bg-elevated);border-color:var(--border-hi)}
+.badge.blk-1-8{color:var(--blk-1);border-color:color-mix(in srgb,var(--blk-1) 55%,transparent)}
+.badge.blk-9-17{color:var(--blk-2);border-color:color-mix(in srgb,var(--blk-2) 55%,transparent)}
+.badge.blk-18-25{color:var(--blk-3);border-color:color-mix(in srgb,var(--blk-3) 55%,transparent)}
+
+/* ---------- Contador de progreso ---------- */
+.progress{margin-bottom:1.1rem;padding:.8rem 1rem;background:var(--bg-elevated);border:1px solid var(--border);border-radius:var(--radius);transition:var(--t)}
+.progress-pills{display:flex;flex-wrap:wrap;gap:.5rem}
+.progress .badge{font-size:.85rem;padding:.2rem .85rem}
+.badge.st-aprendido{color:var(--accent-success);background:var(--success-soft);border-color:var(--success-line)}
+.badge.st-repasar{color:var(--accent-kanji);background:linear-gradient(135deg,var(--kanji-soft),var(--primary-soft));border-color:var(--primary-line)}
+.badge.st-pendiente{color:var(--text-muted);background:var(--bg-card);border-color:var(--border-hi)}
+.progress-bar{display:flex;height:6px;margin-top:.7rem;overflow:hidden;background:var(--border);border-radius:999px}
+.progress-bar span{display:block;height:100%;transition:width .3s ease}
+.seg-ok{background:var(--accent-success)}
+.seg-review{background:var(--accent-primary)}
+
+/* ---------- Opción múltiple ---------- */
+.mc,.reading{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem 1.3rem;margin-bottom:1.1rem;transition:var(--t)}
+.mc:hover,.reading:hover{border-color:var(--border-hi)}
+.mc .q{margin:0 0 .75rem;font-size:1.08rem;line-height:2}
+.reading h3{line-height:1.9}
+.options{display:grid;gap:.55rem}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:.75rem;line-height:1.9;text-align:left;background:var(--bg-elevated);border:1px solid var(--border-hi);border-radius:10px;padding:.6rem .9rem;transition:var(--t)}
+.opt:hover:not(:disabled){border-color:var(--accent-furigana);background:var(--furi-soft);transform:translateX(3px)}
+.opt.sel{border-color:var(--accent-furigana);background:var(--furi-soft);box-shadow:0 0 14px var(--furi-soft)}
+.opt:disabled{cursor:default;color:var(--text-muted)}
+.opt.ok,.opt.ok:disabled{color:var(--text-main);border-color:var(--accent-success);background:var(--success-soft);box-shadow:0 0 16px var(--success-soft)}
+.opt.ok::after{content:"✓";color:var(--accent-success);font-weight:700}
+.opt.bad,.opt.bad:disabled{color:var(--text-main);border-color:var(--accent-primary);background:var(--primary-soft);box-shadow:0 0 16px var(--primary-soft)}
+.opt.bad::after{content:"✗";color:var(--accent-primary);font-weight:700}
+.explain{line-height:1.9;margin:.75rem 0 0;padding:.55rem .85rem;color:var(--text-muted);font-size:.92rem;background:var(--furi-soft);border-left:3px solid var(--accent-furigana);border-radius:0 8px 8px 0;transition:var(--t)}
+
+/* ---------- Lecturas y furigana ---------- */
+.reading .text{font-size:1.5rem;line-height:2.5;margin:.4rem 0 1.1rem;padding:.6rem 1.1rem;background:var(--bg-elevated);border-left:4px solid var(--accent-primary);border-radius:0 10px 10px 0;transition:var(--t)}
+rt{font-size:.5em;color:var(--accent-furigana);font-weight:500;transition:color .2s ease}
+.no-furi rt{visibility:hidden}
+
+/* ---------- Simulacro ---------- */
+.btn{background:linear-gradient(135deg,var(--accent-primary),var(--primary-dark));color:var(--on-primary);border:0;border-radius:10px;padding:.65rem 1.6rem;font-weight:700;box-shadow:0 4px 18px var(--primary-soft);transition:var(--t)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1);box-shadow:0 8px 26px var(--primary-line)}
+.btn:active{transform:translateY(0)}
+#startExam{padding:.8rem 2.4rem;font-size:1.1rem;background:linear-gradient(135deg,var(--primary-dark),var(--accent-primary) 45%,var(--accent-kanji));box-shadow:0 0 0 1px var(--kanji-line),0 6px 28px var(--primary-line)}
+.opts{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin:.4rem 0 .2rem}
+fieldset{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);margin:0 0 1rem;padding:.8rem 1.1rem;transition:var(--t)}
+legend{color:var(--accent-furigana);font-weight:700;padding:0 .5rem}
+.score{font-size:3.4rem;font-weight:700;margin:.2rem 0;background:linear-gradient(135deg,var(--accent-kanji),var(--accent-primary));-webkit-background-clip:text;background-clip:text;color:transparent}
+.score small{font-size:1.2rem;color:var(--text-muted);-webkit-text-fill-color:var(--text-muted)}
+.breakdown{list-style:none;padding:0;margin:0 0 1.5rem}
+.breakdown li{padding:.45rem .9rem;margin-bottom:.4rem;background:var(--bg-card);border:1px solid var(--border);border-left:3px solid var(--accent-furigana);border-radius:8px;transition:var(--t)}
+
+/* ---------- Frases útiles ---------- */
+.toolbar{align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.chip{background:var(--bg-card);border:1px solid var(--border-hi);color:var(--text-muted);border-radius:999px;padding:.35rem .95rem;font-size:.9rem;transition:var(--t)}
+.chip:hover{color:var(--text-main);border-color:var(--accent-furigana)}
+.chip.active{color:var(--accent-furigana);background:var(--furi-soft);border-color:var(--furi-line);font-weight:700}
+.search{flex:1;min-width:220px;background:var(--bg-card);border:1px solid var(--border-hi);border-radius:999px;padding:.4rem 1rem;color:var(--text-main);transition:var(--t)}
+.search::placeholder{color:var(--text-muted)}
+.search:focus{outline:none;border-color:var(--accent-furigana);box-shadow:0 0 0 3px var(--furi-soft)}
+.phrases{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem}
+.phrases .empty{grid-column:1/-1}
+.phrase{display:flex;flex-direction:column;gap:.45rem;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:var(--t)}
+.phrase:hover{transform:translateY(-3px);border-color:var(--border-hi);box-shadow:0 10px 28px var(--shadow),0 0 0 1px var(--furi-line)}
+.phrase-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.phrase-head .badge{margin:0}
+.phrase-jp{margin:.1rem 0;font-size:1.7rem;font-weight:500;line-height:2.4}
+.phrase-romaji{margin:0;color:var(--text-muted);font-style:italic;font-size:.92rem}
+.phrase-es{margin:.2rem 0 0;padding:.4rem .8rem;font-weight:700;background:var(--bg-elevated);border-left:3px solid var(--accent-primary);border-radius:0 8px 8px 0;transition:var(--t)}
+.phrase-note{margin:0;color:var(--text-muted);font-size:.88rem;line-height:1.9}
+.say-btn{flex:none;padding:.25rem .75rem;font-size:.8rem;font-weight:700;color:var(--accent-furigana);background:var(--furi-soft);border:1px solid var(--furi-line);border-radius:999px;transition:var(--t)}
+.say-btn:hover:not(:disabled){filter:brightness(1.12);transform:translateY(-1px)}
+.say-btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* ---------- Botón flotante de tema ---------- */
+.theme-toggle{position:fixed;bottom:20px;right:20px;z-index:1000;padding:.45rem .95rem;font-size:.85rem;font-weight:700;color:var(--text-main);
+  background:var(--bg-elevated);border:1px solid var(--border-hi);border-radius:999px;box-shadow:0 4px 14px var(--shadow);transition:var(--t)}
+.theme-toggle:hover{transform:translateY(-2px);border-color:var(--accent-furigana)}
+.theme-toggle:active{transform:scale(.97)}
+
+@media (max-width:600px){.kanji{font-size:3.8rem}.reading .text{font-size:1.25rem}#nav button{padding:.35rem .7rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.card:hover,.phrase:hover,.btn:hover,.opt:hover:not(:disabled),.theme-toggle:hover,.audio-btn:hover:not(:disabled){transform:none}}

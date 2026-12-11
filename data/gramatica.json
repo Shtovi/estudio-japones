@@ -1,0 +1,587 @@
+[
+ {
+  "id": "g1",
+  "block": "1-8",
+  "type": "Partículas",
+  "q": "わたし（　）{学生|がくせい}です。",
+  "options": [
+   "を",
+   "は",
+   "に"
+  ],
+  "answer": 1,
+  "explain": "は marca el tema de la oración: «En cuanto a mí, soy estudiante»."
+ },
+ {
+  "id": "g2",
+  "block": "1-8",
+  "type": "Partículas",
+  "q": "これはわたし（　）かさです。",
+  "options": [
+   "を",
+   "で",
+   "の"
+  ],
+  "answer": 2,
+  "explain": "の une dos sustantivos e indica posesión: «mi paraguas»."
+ },
+ {
+  "id": "g3",
+  "block": "1-8",
+  "type": "Partículas",
+  "q": "マリアさんは{学生|がくせい}です。ミラーさん（　）{学生|がくせい}です。",
+  "options": [
+   "も",
+   "を",
+   "の"
+  ],
+  "answer": 0,
+  "explain": "も significa «también» y sustituye a は cuando el predicado se repite."
+ },
+ {
+  "id": "g4",
+  "block": "1-8",
+  "type": "Partículas",
+  "q": "{毎朝|まいあさ}{七時|しちじ}（　）{起|お}きます。",
+  "options": [
+   "で",
+   "に",
+   "を"
+  ],
+  "answer": 1,
+  "explain": "に marca la hora exacta en que ocurre una acción."
+ },
+ {
+  "id": "g5",
+  "block": "1-8",
+  "type": "Partículas",
+  "q": "{昨日|きのう}、デパート（　）かばんを{買|か}いました。",
+  "options": [
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": 2,
+  "explain": "で indica el lugar donde se realiza la acción (comprar)."
+ },
+ {
+  "id": "g6",
+  "block": "1-8",
+  "type": "Partículas",
+  "q": "{日曜日|にちようび}に{友達|ともだち}（　）{映画|えいが}を{見|み}ました。",
+  "options": [
+   "と",
+   "に",
+   "で"
+  ],
+  "answer": 0,
+  "explain": "と indica la persona con quien se hace algo: «con un amigo»."
+ },
+ {
+  "id": "g7",
+  "block": "1-8",
+  "type": "Partículas",
+  "q": "{家|いえ}（　）{会社|かいしゃ}まで、{電車|でんしゃ}で{三十分|さんじゅっぷん}かかります。",
+  "options": [
+   "を",
+   "から",
+   "で"
+  ],
+  "answer": 1,
+  "explain": "〜から〜まで expresa el punto de inicio y el punto final: «desde… hasta…»."
+ },
+ {
+  "id": "g8",
+  "block": "1-8",
+  "type": "Conjugaciones",
+  "q": "{昨日|きのう}、{本|ほん}を（　）。",
+  "options": [
+   "{読|よ}みます",
+   "{読|よ}みません",
+   "{読|よ}みました"
+  ],
+  "answer": 2,
+  "explain": "{昨日|きのう} (ayer) exige el pasado afirmativo cortés: 〜ました."
+ },
+ {
+  "id": "g9",
+  "block": "1-8",
+  "type": "Conjugaciones",
+  "q": "A：コーヒーを{飲|の}みますか。　B：いいえ、（　）。",
+  "options": [
+   "{飲|の}みません",
+   "{飲|の}みました",
+   "{飲|の}みませんでした"
+  ],
+  "answer": 0,
+  "explain": "Respuesta negativa en presente/futuro: 〜ません."
+ },
+ {
+  "id": "g10",
+  "block": "1-8",
+  "type": "Conjugaciones",
+  "q": "{先週|せんしゅう}の{日曜日|にちようび}、どこも（　）。",
+  "options": [
+   "{行|い}きません",
+   "{行|い}きませんでした",
+   "{行|い}きました"
+  ],
+  "answer": 1,
+  "explain": "どこも va con negativo, y {先週|せんしゅう} pide pasado: 〜ませんでした."
+ },
+ {
+  "id": "g11",
+  "block": "1-8",
+  "type": "Conjugaciones",
+  "q": "このカメラは（　）です。",
+  "options": [
+   "{高|たか}いじゃない",
+   "{高|たか}くじゃない",
+   "{高|たか}くない"
+  ],
+  "answer": 2,
+  "explain": "Los adjetivos い forman el negativo cambiando い por くない: {高|たか}くないです."
+ },
+ {
+  "id": "g12",
+  "block": "1-8",
+  "type": "Estructura",
+  "q": "{東京|とうきょう}は（　）{町|まち}です。",
+  "options": [
+   "にぎやかな",
+   "にぎやか",
+   "にぎやかい"
+  ],
+  "answer": 0,
+  "explain": "Los adjetivos な llevan な antes de un sustantivo: にぎやかな{町|まち}."
+ },
+ {
+  "id": "g13",
+  "block": "1-8",
+  "type": "Estructura",
+  "q": "¿Cuál oración es correcta?",
+  "options": [
+   "これはミラーさんがかばんです。",
+   "これはミラーさんのかばんです。",
+   "ミラーさんのこれはかばんです。"
+  ],
+  "answer": 1,
+  "explain": "Estructura básica: これは + N1 の N2 です («Esto es la bolsa del Sr. Miller»)."
+ },
+ {
+  "id": "g14",
+  "block": "1-8",
+  "type": "Vocabulario",
+  "q": "{昨日|きのう}は{月曜日|げつようび}でした。{今日|きょう}は（　）です。",
+  "options": [
+   "{水曜日|すいようび}",
+   "{日曜日|にちようび}",
+   "{火曜日|かようび}"
+  ],
+  "answer": 2,
+  "explain": "Después del lunes ({月曜日|げつようび}) viene el martes ({火曜日|かようび})."
+ },
+ {
+  "id": "g15",
+  "block": "1-8",
+  "type": "Vocabulario",
+  "q": "「いくらですか」は{何|なに}を{聞|き}く{質問|しつもん}ですか。",
+  "options": [
+   "El precio",
+   "La hora",
+   "El lugar"
+  ],
+  "answer": 0,
+  "explain": "いくら pregunta cuánto cuesta algo."
+ },
+ {
+  "id": "g16",
+  "block": "9-17",
+  "type": "Partículas",
+  "q": "わたしは{犬|いぬ}（　）{好|す}きです。",
+  "options": [
+   "を",
+   "が",
+   "に"
+  ],
+  "answer": 1,
+  "explain": "{好|す}き（です）, {上手|じょうず} y わかります llevan が para el objeto."
+ },
+ {
+  "id": "g17",
+  "block": "9-17",
+  "type": "Partículas",
+  "q": "{机|つくえ}の{上|うえ}（　）{本|ほん}があります。",
+  "options": [
+   "で",
+   "を",
+   "に"
+  ],
+  "answer": 2,
+  "explain": "に marca el lugar donde existe algo con あります/います."
+ },
+ {
+  "id": "g18",
+  "block": "9-17",
+  "type": "Partículas",
+  "q": "{日本|にほん}へ{日本語|にほんご}を{勉強|べんきょう}（　）{来|き}ました。",
+  "options": [
+   "に",
+   "を",
+   "で"
+  ],
+  "answer": 0,
+  "explain": "Verbo en raíz + に + {行|い}きます/{来|き}ます expresa propósito del movimiento."
+ },
+ {
+  "id": "g19",
+  "block": "9-17",
+  "type": "Partículas",
+  "q": "{東京|とうきょう}は{大阪|おおさか}（　）{大|おお}きいです。",
+  "options": [
+   "から",
+   "より",
+   "まで"
+  ],
+  "answer": 1,
+  "explain": "N1 は N2 より adjetivo: «N1 es más … que N2»."
+ },
+ {
+  "id": "g20",
+  "block": "9-17",
+  "type": "Partículas",
+  "q": "スポーツの{中|なか}で、{何|なに}（　）いちばん{好|す}きですか。",
+  "options": [
+   "を",
+   "で",
+   "が"
+  ],
+  "answer": 2,
+  "explain": "{好|す}き exige が para lo que gusta; いちばん indica el superlativo."
+ },
+ {
+  "id": "g21",
+  "block": "9-17",
+  "type": "Partículas",
+  "q": "{時間|じかん}がありません（　）、パーティーに{行|い}きません。",
+  "options": [
+   "から",
+   "まで",
+   "より"
+  ],
+  "answer": 0,
+  "explain": "から tras una oración expresa la razón: «porque no tengo tiempo»."
+ },
+ {
+  "id": "g22",
+  "block": "9-17",
+  "type": "Conjugaciones",
+  "q": "「{飲|の}みます」の て{形|けい} はどれですか。",
+  "options": [
+   "{飲|の}みて",
+   "{飲|の}んで",
+   "{飲|の}って"
+  ],
+  "answer": 1,
+  "explain": "Los verbos en み・び・に cambian a んで."
+ },
+ {
+  "id": "g23",
+  "block": "9-17",
+  "type": "Conjugaciones",
+  "q": "「{行|い}きます」の て{形|けい} はどれですか。",
+  "options": [
+   "{行|い}いて",
+   "{行|い}きて",
+   "{行|い}って"
+  ],
+  "answer": 2,
+  "explain": "{行|い}く es irregular: su て{形|けい} es {行|い}って (no {行|い}いて)."
+ },
+ {
+  "id": "g24",
+  "block": "9-17",
+  "type": "Conjugaciones",
+  "q": "{昨日|きのう}は{天気|てんき}が（　）。",
+  "options": [
+   "よかったです",
+   "いかったです",
+   "よいでした"
+  ],
+  "answer": 0,
+  "explain": "いい es irregular: pasado よかったです."
+ },
+ {
+  "id": "g25",
+  "block": "9-17",
+  "type": "Conjugaciones",
+  "q": "ここでたばこを（　）はいけません。",
+  "options": [
+   "{吸|す}い",
+   "{吸|す}って",
+   "{吸|す}う"
+  ],
+  "answer": 1,
+  "explain": "〜てはいけません expresa prohibición y usa la forma て."
+ },
+ {
+  "id": "g26",
+  "block": "9-17",
+  "type": "Conjugaciones",
+  "q": "ここで{走|はし}（　）ください。",
+  "options": [
+   "りないで",
+   "らなくて",
+   "らないで"
+  ],
+  "answer": 2,
+  "explain": "Forma ない + でください = «por favor, no…»."
+ },
+ {
+  "id": "g27",
+  "block": "9-17",
+  "type": "Vocabulario",
+  "q": "{学生|がくせい}が{三|さん}（　）います。",
+  "options": [
+   "{人|にん}",
+   "つ",
+   "{枚|まい}"
+  ],
+  "answer": 0,
+  "explain": "{人|ひと} es el contador de personas."
+ },
+ {
+  "id": "g28",
+  "block": "9-17",
+  "type": "Vocabulario",
+  "q": "«いちばん» significa…",
+  "options": [
+   "un poco",
+   "el más (superlativo)",
+   "a menudo"
+  ],
+  "answer": 1,
+  "explain": "いちばん se usa para el grado máximo: «el más…»."
+ },
+ {
+  "id": "g29",
+  "block": "9-17",
+  "type": "Estructura",
+  "q": "¿Cuál oración es correcta?",
+  "options": [
+   "{日本|にほん}へ{友達|ともだち}に{会|あ}いを{行|い}きます。",
+   "{日本|にほん}へ{友達|ともだち}を{会|あ}いに{行|い}きます。",
+   "{日本|にほん}へ{友達|ともだち}に{会|あ}いに{行|い}きます。"
+  ],
+  "answer": 2,
+  "explain": "{会|あ}う lleva に: {友達|ともだち}に{会|あ}う. Luego raíz + に{行|い}きます expresa propósito."
+ },
+ {
+  "id": "g30",
+  "block": "9-17",
+  "type": "Estructura",
+  "q": "この{部屋|へや}は{広|ひろ}（　）、{明|あか}るいです。",
+  "options": [
+   "くて",
+   "いで",
+   "くで"
+  ],
+  "answer": 0,
+  "explain": "Para unir adjetivos い: se cambia い por くて."
+ },
+ {
+  "id": "g31",
+  "block": "18-25",
+  "type": "Partículas",
+  "q": "{日本語|にほんご}を{話|はな}す（　）ができます。",
+  "options": [
+   "もの",
+   "こと",
+   "ところ"
+  ],
+  "answer": 1,
+  "explain": "Verbo en forma diccionario + ことができます expresa capacidad."
+ },
+ {
+  "id": "g32",
+  "block": "18-25",
+  "type": "Partículas",
+  "q": "{明日|あした}は{雨|あめ}が{降|ふ}る（　）{思|おも}います。",
+  "options": [
+   "に",
+   "で",
+   "と"
+  ],
+  "answer": 2,
+  "explain": "〜と{思|おも}います expresa opinión o suposición: «creo que…»."
+ },
+ {
+  "id": "g33",
+  "block": "18-25",
+  "type": "Partículas",
+  "q": "わたしは{母|はは}（　）セーターをもらいました。",
+  "options": [
+   "に",
+   "を",
+   "が"
+  ],
+  "answer": 0,
+  "explain": "もらいます marca con に a quien da el objeto."
+ },
+ {
+  "id": "g34",
+  "block": "18-25",
+  "type": "Partículas",
+  "q": "{山田|やまだ}さんは{私|わたし}にお{土産|みやげ}（　）くれました。",
+  "options": [
+   "が",
+   "を",
+   "で"
+  ],
+  "answer": 1,
+  "explain": "くれました: el objeto recibido va con を."
+ },
+ {
+  "id": "g35",
+  "block": "18-25",
+  "type": "Partículas",
+  "q": "{日本語|にほんご}が{上手|じょうず}（　）なりました。",
+  "options": [
+   "が",
+   "を",
+   "に"
+  ],
+  "answer": 2,
+  "explain": "Adjetivo な + になります: «llegar a ser»."
+ },
+ {
+  "id": "g36",
+  "block": "18-25",
+  "type": "Partículas",
+  "q": "{雨|あめ}（　）{降|ふ}ったら、{行|い}きません。",
+  "options": [
+   "が",
+   "を",
+   "に"
+  ],
+  "answer": 0,
+  "explain": "{降|ふ}る se usa con が: {雨|あめ}が{降|ふ}る. Con たら: «si llueve»."
+ },
+ {
+  "id": "g37",
+  "block": "18-25",
+  "type": "Conjugaciones",
+  "q": "「{食|た}べます」の{辞書形|じしょけい}はどれですか。",
+  "options": [
+   "{食|た}べて",
+   "{食|た}べる",
+   "{食|た}べた"
+  ],
+  "answer": 1,
+  "explain": "La forma diccionario de {食|た}べます es {食|た}べる."
+ },
+ {
+  "id": "g38",
+  "block": "18-25",
+  "type": "Conjugaciones",
+  "q": "{富士山|ふじさん}に{登|のぼ}（　）ことがあります。",
+  "options": [
+   "って",
+   "ます",
+   "った"
+  ],
+  "answer": 2,
+  "explain": "Forma た + ことがあります expresa experiencia: «he escalado»."
+ },
+ {
+  "id": "g39",
+  "block": "18-25",
+  "type": "Conjugaciones",
+  "q": "{雨|あめ}が（　）、{行|い}きません。",
+  "options": [
+   "{降|ふ}ったら",
+   "{降|ふ}りたら",
+   "{降|ふ}るたら"
+  ],
+  "answer": 0,
+  "explain": "La condicional se forma con la forma た + ら: {降|ふ}ったら."
+ },
+ {
+  "id": "g40",
+  "block": "18-25",
+  "type": "Conjugaciones",
+  "q": "{日曜日|にちようび}はテニスをしたり、{映画|えいが}を（　）します。",
+  "options": [
+   "{見|み}て",
+   "{見|み}たり",
+   "{見|み}た"
+  ],
+  "answer": 1,
+  "explain": "〜たり〜たりします enumera acciones: «a veces… a veces…»."
+ },
+ {
+  "id": "g41",
+  "block": "18-25",
+  "type": "Vocabulario",
+  "q": "«きっと» significa…",
+  "options": [
+   "a veces",
+   "todavía no",
+   "seguramente"
+  ],
+  "answer": 2,
+  "explain": "きっと expresa gran certeza del hablante."
+ },
+ {
+  "id": "g42",
+  "block": "18-25",
+  "type": "Vocabulario",
+  "q": "«だんだん» significa…",
+  "options": [
+   "poco a poco",
+   "de repente",
+   "siempre"
+  ],
+  "answer": 0,
+  "explain": "だんだん indica un cambio gradual."
+ },
+ {
+  "id": "g43",
+  "block": "18-25",
+  "type": "Estructura",
+  "q": "¿Cuál oración es correcta?",
+  "options": [
+   "これは{母|はは}が{作|つく}るたケーキです。",
+   "これは{母|はは}が{作|つく}ったケーキです。",
+   "これは{母|はは}を{作|つく}ったケーキです。"
+  ],
+  "answer": 1,
+  "explain": "La oración modificadora va antes del sustantivo en forma simple: {母|はは}が{作|つく}ったケーキ."
+ },
+ {
+  "id": "g44",
+  "block": "18-25",
+  "type": "Estructura",
+  "q": "{友達|ともだち}が{日本語|にほんご}を{教|おし}え（　）。",
+  "options": [
+   "てあげました",
+   "てもらいました",
+   "てくれました"
+  ],
+  "answer": 2,
+  "explain": "Un amigo hace un favor para mí: 〜てくれました."
+ },
+ {
+  "id": "g45",
+  "block": "18-25",
+  "type": "Estructura",
+  "q": "¿Cuál significa «Aunque llueva, iré»?",
+  "options": [
+   "{雨|あめ}が{降|ふ}っても、{行|い}きます。",
+   "{雨|あめ}が{降|ふ}ったら、{行|い}きません。",
+   "{雨|あめ}が{降|ふ}るから、{行|い}きます。"
+  ],
+  "answer": 0,
+  "explain": "〜ても expresa concesión: «aunque…»."
+ }
+]

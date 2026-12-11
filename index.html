@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nihongo Study</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand">日本語を勉強</h1>
+    <nav id="nav" aria-label="Vistas">
+      <button data-view="kanjis">Kanjis (1–50)</button>
+      <button data-view="gramatica">Gramática</button>
+      <button data-view="lecturas">Lecturas</button>
+      <button data-view="examen">Simulacro de Examen</button>
+      <button data-view="frases">Frases útiles</button>
+    </nav>
+    <label class="block-filter">Bloque
+      <select id="blockFilter">
+        <option value="all">Todas</option>
+        <option value="1-8">Lecciones 1–8</option>
+        <option value="9-17">Lecciones 9–17</option>
+        <option value="18-25">Lecciones 18–25</option>
+      </select>
+    </label>
+  </header>
+  <main id="view" aria-live="polite"></main>
+  <button id="themeToggle" class="theme-toggle" type="button" aria-label="Cambiar tema"></button>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

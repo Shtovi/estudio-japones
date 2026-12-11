@@ -1,0 +1,952 @@
+[
+ {
+  "k": "一",
+  "meaning": "uno",
+  "on": "イチ, イツ",
+  "kun": "ひと(つ)",
+  "strokes": 1,
+  "examples": [
+   {
+    "w": "一月",
+    "r": "いちがつ",
+    "t": "enero"
+   },
+   {
+    "w": "一人",
+    "r": "ひとり",
+    "t": "una persona"
+   }
+  ]
+ },
+ {
+  "k": "二",
+  "meaning": "dos",
+  "on": "ニ",
+  "kun": "ふた(つ)",
+  "strokes": 2,
+  "examples": [
+   {
+    "w": "二月",
+    "r": "にがつ",
+    "t": "febrero"
+   },
+   {
+    "w": "二人",
+    "r": "ふたり",
+    "t": "dos personas"
+   }
+  ]
+ },
+ {
+  "k": "三",
+  "meaning": "tres",
+  "on": "サン",
+  "kun": "み(っつ)",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "三月",
+    "r": "さんがつ",
+    "t": "marzo"
+   },
+   {
+    "w": "三日",
+    "r": "みっか",
+    "t": "día 3 / tres días"
+   }
+  ]
+ },
+ {
+  "k": "四",
+  "meaning": "cuatro",
+  "on": "シ",
+  "kun": "よ(っつ), よん",
+  "strokes": 5,
+  "examples": [
+   {
+    "w": "四月",
+    "r": "しがつ",
+    "t": "abril"
+   },
+   {
+    "w": "四人",
+    "r": "よにん",
+    "t": "cuatro personas"
+   }
+  ]
+ },
+ {
+  "k": "五",
+  "meaning": "cinco",
+  "on": "ゴ",
+  "kun": "いつ(つ)",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "五月",
+    "r": "ごがつ",
+    "t": "mayo"
+   },
+   {
+    "w": "五日",
+    "r": "いつか",
+    "t": "día 5 / cinco días"
+   }
+  ]
+ },
+ {
+  "k": "六",
+  "meaning": "seis",
+  "on": "ロク",
+  "kun": "む(っつ)",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "六月",
+    "r": "ろくがつ",
+    "t": "junio"
+   },
+   {
+    "w": "六日",
+    "r": "むいか",
+    "t": "día 6 / seis días"
+   }
+  ]
+ },
+ {
+  "k": "七",
+  "meaning": "siete",
+  "on": "シチ",
+  "kun": "なな(つ), なの",
+  "strokes": 2,
+  "examples": [
+   {
+    "w": "七月",
+    "r": "しちがつ",
+    "t": "julio"
+   },
+   {
+    "w": "七日",
+    "r": "なのか",
+    "t": "día 7 / siete días"
+   }
+  ]
+ },
+ {
+  "k": "八",
+  "meaning": "ocho",
+  "on": "ハチ",
+  "kun": "や(っつ)",
+  "strokes": 2,
+  "examples": [
+   {
+    "w": "八月",
+    "r": "はちがつ",
+    "t": "agosto"
+   },
+   {
+    "w": "八日",
+    "r": "ようか",
+    "t": "día 8 / ocho días"
+   }
+  ]
+ },
+ {
+  "k": "九",
+  "meaning": "nueve",
+  "on": "キュウ, ク",
+  "kun": "ここの(つ)",
+  "strokes": 2,
+  "examples": [
+   {
+    "w": "九月",
+    "r": "くがつ",
+    "t": "septiembre"
+   },
+   {
+    "w": "九日",
+    "r": "ここのか",
+    "t": "día 9 / nueve días"
+   }
+  ]
+ },
+ {
+  "k": "十",
+  "meaning": "diez",
+  "on": "ジュウ",
+  "kun": "とお",
+  "strokes": 2,
+  "examples": [
+   {
+    "w": "十月",
+    "r": "じゅうがつ",
+    "t": "octubre"
+   },
+   {
+    "w": "十日",
+    "r": "とおか",
+    "t": "día 10 / diez días"
+   }
+  ]
+ },
+ {
+  "k": "人",
+  "meaning": "persona",
+  "on": "ジン, ニン",
+  "kun": "ひと",
+  "strokes": 2,
+  "examples": [
+   {
+    "w": "日本人",
+    "r": "にほんじん",
+    "t": "japonés/a"
+   },
+   {
+    "w": "三人",
+    "r": "さんにん",
+    "t": "tres personas"
+   }
+  ]
+ },
+ {
+  "k": "大",
+  "meaning": "grande",
+  "on": "ダイ, タイ",
+  "kun": "おお(きい)",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "大学",
+    "r": "だいがく",
+    "t": "universidad"
+   },
+   {
+    "w": "大きい",
+    "r": "おおきい",
+    "t": "grande"
+   }
+  ]
+ },
+ {
+  "k": "学",
+  "meaning": "estudiar, aprender",
+  "on": "ガク",
+  "kun": "まな(ぶ)",
+  "strokes": 8,
+  "examples": [
+   {
+    "w": "学生",
+    "r": "がくせい",
+    "t": "estudiante"
+   },
+   {
+    "w": "学校",
+    "r": "がっこう",
+    "t": "escuela"
+   }
+  ]
+ },
+ {
+  "k": "先",
+  "meaning": "antes, anterior",
+  "on": "セン",
+  "kun": "さき",
+  "strokes": 6,
+  "examples": [
+   {
+    "w": "先生",
+    "r": "せんせい",
+    "t": "profesor/a"
+   },
+   {
+    "w": "先月",
+    "r": "せんげつ",
+    "t": "el mes pasado"
+   }
+  ]
+ },
+ {
+  "k": "生",
+  "meaning": "vida, nacer",
+  "on": "セイ, ショウ",
+  "kun": "い(きる), う(まれる), なま",
+  "strokes": 5,
+  "examples": [
+   {
+    "w": "先生",
+    "r": "せんせい",
+    "t": "profesor/a"
+   },
+   {
+    "w": "生まれる",
+    "r": "うまれる",
+    "t": "nacer"
+   }
+  ]
+ },
+ {
+  "k": "日",
+  "meaning": "día, sol",
+  "on": "ニチ, ジツ",
+  "kun": "ひ, か",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "日本",
+    "r": "にほん",
+    "t": "Japón"
+   },
+   {
+    "w": "日曜日",
+    "r": "にちようび",
+    "t": "domingo"
+   }
+  ]
+ },
+ {
+  "k": "本",
+  "meaning": "libro, origen",
+  "on": "ホン",
+  "kun": "もと",
+  "strokes": 5,
+  "examples": [
+   {
+    "w": "本",
+    "r": "ほん",
+    "t": "libro"
+   },
+   {
+    "w": "日本",
+    "r": "にほん",
+    "t": "Japón"
+   }
+  ]
+ },
+ {
+  "k": "会",
+  "meaning": "reunirse, encontrar",
+  "on": "カイ, エ",
+  "kun": "あ(う)",
+  "strokes": 6,
+  "examples": [
+   {
+    "w": "会社",
+    "r": "かいしゃ",
+    "t": "empresa"
+   },
+   {
+    "w": "会う",
+    "r": "あう",
+    "t": "encontrarse"
+   }
+  ]
+ },
+ {
+  "k": "社",
+  "meaning": "empresa, santuario",
+  "on": "シャ",
+  "kun": "やしろ",
+  "strokes": 7,
+  "examples": [
+   {
+    "w": "会社",
+    "r": "かいしゃ",
+    "t": "empresa"
+   },
+   {
+    "w": "神社",
+    "r": "じんじゃ",
+    "t": "santuario sintoísta"
+   }
+  ]
+ },
+ {
+  "k": "員",
+  "meaning": "miembro, empleado",
+  "on": "イン",
+  "kun": "—",
+  "strokes": 10,
+  "examples": [
+   {
+    "w": "会社員",
+    "r": "かいしゃいん",
+    "t": "empleado/a de empresa"
+   },
+   {
+    "w": "店員",
+    "r": "てんいん",
+    "t": "dependiente/a"
+   }
+  ]
+ },
+ {
+  "k": "何",
+  "meaning": "qué",
+  "on": "カ",
+  "kun": "なに, なん",
+  "strokes": 7,
+  "examples": [
+   {
+    "w": "何",
+    "r": "なに",
+    "t": "qué"
+   },
+   {
+    "w": "何時",
+    "r": "なんじ",
+    "t": "qué hora"
+   }
+  ]
+ },
+ {
+  "k": "私",
+  "meaning": "yo, privado",
+  "on": "シ",
+  "kun": "わたし, わたくし",
+  "strokes": 7,
+  "examples": [
+   {
+    "w": "私",
+    "r": "わたし",
+    "t": "yo"
+   },
+   {
+    "w": "私立",
+    "r": "しりつ",
+    "t": "privado (centros)"
+   }
+  ]
+ },
+ {
+  "k": "自",
+  "meaning": "uno mismo",
+  "on": "ジ, シ",
+  "kun": "みずか(ら)",
+  "strokes": 6,
+  "examples": [
+   {
+    "w": "自分",
+    "r": "じぶん",
+    "t": "uno mismo"
+   },
+   {
+    "w": "自転車",
+    "r": "じてんしゃ",
+    "t": "bicicleta"
+   }
+  ]
+ },
+ {
+  "k": "車",
+  "meaning": "coche, vehículo",
+  "on": "シャ",
+  "kun": "くるま",
+  "strokes": 7,
+  "examples": [
+   {
+    "w": "車",
+    "r": "くるま",
+    "t": "coche"
+   },
+   {
+    "w": "電車",
+    "r": "でんしゃ",
+    "t": "tren"
+   }
+  ]
+ },
+ {
+  "k": "男",
+  "meaning": "hombre, varón",
+  "on": "ダン, ナン",
+  "kun": "おとこ",
+  "strokes": 7,
+  "examples": [
+   {
+    "w": "男",
+    "r": "おとこ",
+    "t": "hombre"
+   },
+   {
+    "w": "男の子",
+    "r": "おとこのこ",
+    "t": "niño"
+   }
+  ]
+ },
+ {
+  "k": "女",
+  "meaning": "mujer",
+  "on": "ジョ, ニョ",
+  "kun": "おんな",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "女",
+    "r": "おんな",
+    "t": "mujer"
+   },
+   {
+    "w": "女の子",
+    "r": "おんなのこ",
+    "t": "niña"
+   }
+  ]
+ },
+ {
+  "k": "山",
+  "meaning": "montaña",
+  "on": "サン",
+  "kun": "やま",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "山",
+    "r": "やま",
+    "t": "montaña"
+   },
+   {
+    "w": "富士山",
+    "r": "ふじさん",
+    "t": "monte Fuji"
+   }
+  ]
+ },
+ {
+  "k": "田",
+  "meaning": "arrozal",
+  "on": "デン",
+  "kun": "た",
+  "strokes": 5,
+  "examples": [
+   {
+    "w": "田中",
+    "r": "たなか",
+    "t": "Tanaka (apellido)"
+   },
+   {
+    "w": "田んぼ",
+    "r": "たんぼ",
+    "t": "arrozal"
+   }
+  ]
+ },
+ {
+  "k": "川",
+  "meaning": "río",
+  "on": "セン",
+  "kun": "かわ",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "川",
+    "r": "かわ",
+    "t": "río"
+   },
+   {
+    "w": "小川",
+    "r": "おがわ",
+    "t": "arroyo"
+   }
+  ]
+ },
+ {
+  "k": "中",
+  "meaning": "centro, dentro",
+  "on": "チュウ",
+  "kun": "なか",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "中",
+    "r": "なか",
+    "t": "dentro"
+   },
+   {
+    "w": "中国",
+    "r": "ちゅうごく",
+    "t": "China"
+   }
+  ]
+ },
+ {
+  "k": "力",
+  "meaning": "fuerza",
+  "on": "リョク, リキ",
+  "kun": "ちから",
+  "strokes": 2,
+  "examples": [
+   {
+    "w": "力",
+    "r": "ちから",
+    "t": "fuerza"
+   },
+   {
+    "w": "体力",
+    "r": "たいりょく",
+    "t": "resistencia física"
+   }
+  ]
+ },
+ {
+  "k": "子",
+  "meaning": "niño/a",
+  "on": "シ, ス",
+  "kun": "こ",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "子ども",
+    "r": "こども",
+    "t": "niño/a"
+   },
+   {
+    "w": "女子",
+    "r": "じょし",
+    "t": "chica"
+   }
+  ]
+ },
+ {
+  "k": "名",
+  "meaning": "nombre",
+  "on": "メイ, ミョウ",
+  "kun": "な",
+  "strokes": 6,
+  "examples": [
+   {
+    "w": "名前",
+    "r": "なまえ",
+    "t": "nombre"
+   },
+   {
+    "w": "有名",
+    "r": "ゆうめい",
+    "t": "famoso"
+   }
+  ]
+ },
+ {
+  "k": "語",
+  "meaning": "idioma, palabra",
+  "on": "ゴ",
+  "kun": "かた(る)",
+  "strokes": 14,
+  "examples": [
+   {
+    "w": "日本語",
+    "r": "にほんご",
+    "t": "idioma japonés"
+   },
+   {
+    "w": "英語",
+    "r": "えいご",
+    "t": "inglés"
+   }
+  ]
+ },
+ {
+  "k": "国",
+  "meaning": "país",
+  "on": "コク",
+  "kun": "くに",
+  "strokes": 8,
+  "examples": [
+   {
+    "w": "国",
+    "r": "くに",
+    "t": "país"
+   },
+   {
+    "w": "外国",
+    "r": "がいこく",
+    "t": "extranjero"
+   }
+  ]
+ },
+ {
+  "k": "円",
+  "meaning": "yen, círculo",
+  "on": "エン",
+  "kun": "まる(い)",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "千円",
+    "r": "せんえん",
+    "t": "mil yenes"
+   },
+   {
+    "w": "円",
+    "r": "えん",
+    "t": "yen"
+   }
+  ]
+ },
+ {
+  "k": "百",
+  "meaning": "cien",
+  "on": "ヒャク",
+  "kun": "—",
+  "strokes": 6,
+  "examples": [
+   {
+    "w": "百",
+    "r": "ひゃく",
+    "t": "cien"
+   },
+   {
+    "w": "三百",
+    "r": "さんびゃく",
+    "t": "trescientos"
+   }
+  ]
+ },
+ {
+  "k": "千",
+  "meaning": "mil",
+  "on": "セン",
+  "kun": "ち",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "千",
+    "r": "せん",
+    "t": "mil"
+   },
+   {
+    "w": "三千",
+    "r": "さんぜん",
+    "t": "tres mil"
+   }
+  ]
+ },
+ {
+  "k": "万",
+  "meaning": "diez mil",
+  "on": "マン, バン",
+  "kun": "—",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "一万",
+    "r": "いちまん",
+    "t": "diez mil"
+   },
+   {
+    "w": "万年筆",
+    "r": "まんねんひつ",
+    "t": "pluma estilográfica"
+   }
+  ]
+ },
+ {
+  "k": "月",
+  "meaning": "luna, mes",
+  "on": "ゲツ, ガツ",
+  "kun": "つき",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "月曜日",
+    "r": "げつようび",
+    "t": "lunes"
+   },
+   {
+    "w": "今月",
+    "r": "こんげつ",
+    "t": "este mes"
+   }
+  ]
+ },
+ {
+  "k": "火",
+  "meaning": "fuego",
+  "on": "カ",
+  "kun": "ひ",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "火曜日",
+    "r": "かようび",
+    "t": "martes"
+   },
+   {
+    "w": "火",
+    "r": "ひ",
+    "t": "fuego"
+   }
+  ]
+ },
+ {
+  "k": "水",
+  "meaning": "agua",
+  "on": "スイ",
+  "kun": "みず",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "水曜日",
+    "r": "すいようび",
+    "t": "miércoles"
+   },
+   {
+    "w": "水",
+    "r": "みず",
+    "t": "agua"
+   }
+  ]
+ },
+ {
+  "k": "木",
+  "meaning": "árbol, madera",
+  "on": "モク, ボク",
+  "kun": "き",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "木曜日",
+    "r": "もくようび",
+    "t": "jueves"
+   },
+   {
+    "w": "木",
+    "r": "き",
+    "t": "árbol"
+   }
+  ]
+ },
+ {
+  "k": "金",
+  "meaning": "oro, dinero, metal",
+  "on": "キン, コン",
+  "kun": "かね",
+  "strokes": 8,
+  "examples": [
+   {
+    "w": "金曜日",
+    "r": "きんようび",
+    "t": "viernes"
+   },
+   {
+    "w": "お金",
+    "r": "おかね",
+    "t": "dinero"
+   }
+  ]
+ },
+ {
+  "k": "土",
+  "meaning": "tierra, suelo",
+  "on": "ド, ト",
+  "kun": "つち",
+  "strokes": 3,
+  "examples": [
+   {
+    "w": "土曜日",
+    "r": "どようび",
+    "t": "sábado"
+   },
+   {
+    "w": "土",
+    "r": "つち",
+    "t": "tierra"
+   }
+  ]
+ },
+ {
+  "k": "友",
+  "meaning": "amigo",
+  "on": "ユウ",
+  "kun": "とも",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "友達",
+    "r": "ともだち",
+    "t": "amigo/a"
+   },
+   {
+    "w": "友人",
+    "r": "ゆうじん",
+    "t": "amigo/a"
+   }
+  ]
+ },
+ {
+  "k": "今",
+  "meaning": "ahora",
+  "on": "コン, キン",
+  "kun": "いま",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "今",
+    "r": "いま",
+    "t": "ahora"
+   },
+   {
+    "w": "今日",
+    "r": "きょう",
+    "t": "hoy"
+   }
+  ]
+ },
+ {
+  "k": "毎",
+  "meaning": "cada",
+  "on": "マイ",
+  "kun": "—",
+  "strokes": 6,
+  "examples": [
+   {
+    "w": "毎日",
+    "r": "まいにち",
+    "t": "todos los días"
+   },
+   {
+    "w": "毎朝",
+    "r": "まいあさ",
+    "t": "cada mañana"
+   }
+  ]
+ },
+ {
+  "k": "時",
+  "meaning": "hora, tiempo",
+  "on": "ジ",
+  "kun": "とき",
+  "strokes": 10,
+  "examples": [
+   {
+    "w": "時間",
+    "r": "じかん",
+    "t": "tiempo, horas"
+   },
+   {
+    "w": "何時",
+    "r": "なんじ",
+    "t": "qué hora"
+   }
+  ]
+ },
+ {
+  "k": "分",
+  "meaning": "minuto, dividir",
+  "on": "ブン, フン, ブ",
+  "kun": "わ(かる), わ(ける)",
+  "strokes": 4,
+  "examples": [
+   {
+    "w": "五分",
+    "r": "ごふん",
+    "t": "cinco minutos"
+   },
+   {
+    "w": "自分",
+    "r": "じぶん",
+    "t": "uno mismo"
+   }
+  ]
+ }
+]

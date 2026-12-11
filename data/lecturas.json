@@ -1,0 +1,344 @@
+[
+ {
+  "id": "l1",
+  "block": "1-8",
+  "title": "お{花見|はなみ}",
+  "text": "{来週|らいしゅう}の{日曜日|にちようび}、{友達|ともだち}と{お花見|おはなみ}をします。{公園|こうえん}で{桜|さくら}の{写真|しゃしん}を{撮|と}ります。{昼|ひる}ごはんにお{弁当|べんとう}を{食|た}べます。{朝|あさ}8{時|じ}に{駅|えき}で{会|あ}いましょう。{雨|あめ}の{日|ひ}は{行|い}きません。",
+  "questions": [
+   {
+    "q": "¿Qué van a hacer el próximo domingo?",
+    "options": [
+     "Ver las flores de cerezo en un parque",
+     "Estudiar en la escuela",
+     "Ir de compras al centro"
+    ],
+    "answer": 0,
+    "explain": "お{花見|はなみ}をします: van a ver los cerezos en flor."
+   },
+   {
+    "q": "¿Qué van a comer al mediodía?",
+    "options": [
+     "Pizza en un restaurante",
+     "Un bento (お{弁当|べんとう})",
+     "No van a comer"
+    ],
+    "answer": 1,
+    "explain": "{昼|ひる}ごはんにお{弁当|べんとう}を{食|た}べます."
+   },
+   {
+    "q": "¿Qué pasa si llueve?",
+    "options": [
+     "Van igualmente",
+     "Van al cine",
+     "No van"
+    ],
+    "answer": 2,
+    "explain": "{雨|あめ}の{日|ひ}は{行|い}きません significa «si llueve, no vamos»."
+   }
+  ]
+ },
+ {
+  "id": "l2",
+  "block": "1-8",
+  "title": "もらいました・あげました",
+  "text": "ホルヘさんは{去年|きょねん}、ペルーから{日本|にほん}へ{来|き}ました。ワットさんにテレビをもらいました。{会社|かいしゃ}の{人|ひと}にコンピューターを{借|か}りました。{来週|らいしゅう}、{国|くに}へ{帰|かえ}ります。{友達|ともだち}にテレビと{机|つくえ}をあげました。",
+  "questions": [
+   {
+    "q": "¿De qué país vino Jorge a Japón?",
+    "options": [
+     "Perú",
+     "México",
+     "España"
+    ],
+    "answer": 0,
+    "explain": "ペルーから{日本|にほん}へ{来|き}ました."
+   },
+   {
+    "q": "¿A quién le pidió prestada la computadora?",
+    "options": [
+     "A su profesor",
+     "A una persona de la empresa",
+     "A un amigo de su país"
+    ],
+    "answer": 1,
+    "explain": "{会社|かいしゃ}の{人|ひと}にコンピューターを{借|か}りました."
+   },
+   {
+    "q": "¿Qué hizo con el televisor y el escritorio?",
+    "options": [
+     "Los vendió",
+     "Los devolvió a la empresa",
+     "Se los regaló a un amigo"
+    ],
+    "answer": 2,
+    "explain": "{友達|ともだち}にテレビと{机|つくえ}をあげました."
+   }
+  ]
+ },
+ {
+  "id": "l3",
+  "block": "1-8",
+  "title": "{町|まち}の{生活|せいかつ}・{山|やま}の{生活|せいかつ}",
+  "text": "{山川|やまかわ}さん、お{元気|げんき}ですか。{町|まち}の{生活|せいかつ}は{便利|べんり}ですが、とても{忙|いそが}しいです。{食|た}べ{物|もの}も{高|たか}いです。{山|やま}の{生活|せいかつ}は{静|しず}かです。そして、きれいです。{今度|こんど}、{山|やま}のうちへ{行|い}きましょう。",
+  "questions": [
+   {
+    "q": "¿Cómo es la vida en la ciudad según el texto?",
+    "options": [
+     "Cómoda, pero muy ajetreada",
+     "Tranquila y barata",
+     "Aburrida y silenciosa"
+    ],
+    "answer": 0,
+    "explain": "{町|まち}の{生活|せいかつ}は{便利|べんり}ですが、とても{忙|いそが}しいです."
+   },
+   {
+    "q": "¿Cómo es la comida en la ciudad?",
+    "options": [
+     "Barata",
+     "Cara",
+     "Muy buena"
+    ],
+    "answer": 1,
+    "explain": "{食|た}べ{物|もの}も{高|たか}いです: {高|たか}い = caro."
+   },
+   {
+    "q": "¿Cómo es la vida en la montaña?",
+    "options": [
+     "Ruidosa y cómoda",
+     "Ajetreada y cara",
+     "Silenciosa y bonita"
+    ],
+    "answer": 2,
+    "explain": "{山|やま}の{生活|せいかつ}は{静|しず}かです。そして、きれいです."
+   }
+  ]
+ },
+ {
+  "id": "l4",
+  "block": "9-17",
+  "title": "{日本|にほん}が{好|す}きです",
+  "text": "ムスヤさんは{写真家|しゃしんか}です。{長野|ながの}に{古|ふる}いうちを{買|か}いました。{畳|たたみ}の{部屋|へや}はとても{便利|べんり}ですから、{好|す}きです。{冬|ふゆ}は{寒|さむ}いですから、{大|おお}きいこたつがあります。{奥|おく}さんは{料理|りょうり}が{上手|じょうず}です。",
+  "questions": [
+   {
+    "q": "¿Por qué le gustan las habitaciones de tatami?",
+    "options": [
+     "Porque son muy prácticas",
+     "Porque son baratas",
+     "Porque son nuevas"
+    ],
+    "answer": 0,
+    "explain": "{畳|たたみ}の{部屋|へや}は{便利|べんり}ですから、{好|す}きです: から indica la razón."
+   },
+   {
+    "q": "¿Qué tiene en casa porque el invierno es frío?",
+    "options": [
+     "Una estufa pequeña",
+     "Un kotatsu grande",
+     "Un aire acondicionado"
+    ],
+    "answer": 1,
+    "explain": "{冬|ふゆ}は{寒|さむ}いですから、{大|おお}きいこたつがあります."
+   },
+   {
+    "q": "¿Qué se le da bien a su esposa?",
+    "options": [
+     "Cantar",
+     "Sacar fotos",
+     "Cocinar"
+    ],
+    "answer": 2,
+    "explain": "{奥|おく}さんは{料理|りょうり}が{上手|じょうず}です: {上手|じょうず} va con が."
+   }
+  ]
+ },
+ {
+  "id": "l5",
+  "block": "9-17",
+  "title": "{沖縄|おきなわ}{旅行|りょこう}",
+  "text": "わたしは3{月|がつ}に{初|はじ}めて{沖縄|おきなわ}へ{行|い}きました。{沖縄|おきなわ}は{東京|とうきょう}より{暖|あたた}かいです。{海|うみ}はとてもきれいでした。{沖縄|おきなわ}の{料理|りょうり}はおいしかったです。{人|ひと}は{親切|しんせつ}でした。",
+  "questions": [
+   {
+    "q": "¿Cuándo fue por primera vez a Okinawa?",
+    "options": [
+     "En marzo",
+     "En diciembre",
+     "En agosto"
+    ],
+    "answer": 0,
+    "explain": "3{月|がつ}に{初|はじ}めて{沖縄|おきなわ}へ{行|い}きました."
+   },
+   {
+    "q": "¿Qué lugar es más cálido?",
+    "options": [
+     "Tokio",
+     "Okinawa",
+     "Los dos igual"
+    ],
+    "answer": 1,
+    "explain": "{沖縄|おきなわ}は{東京|とうきょう}より{暖|あたた}かいです: より marca la comparación."
+   },
+   {
+    "q": "¿Cómo estuvo la comida de Okinawa?",
+    "options": [
+     "Cara",
+     "Picante",
+     "Deliciosa"
+    ],
+    "answer": 2,
+    "explain": "おいしかったです es el pasado de おいしい."
+   }
+  ]
+ },
+ {
+  "id": "l6",
+  "block": "9-17",
+  "title": "「{頑張|がんば}るタイム」",
+  "text": "この{会社|かいしゃ}には「{頑張|がんば}るタイム」があります。{昼|ひる}の2{時間|じかん}、{話|はな}してはいけません。{電話|でんわ}をかけてはいけません。{社長|しゃちょう}も{社長室|しゃちょうしつ}で{考|かんが}えます。{月曜日|げつようび}から{木曜日|もくようび}まで{残業|ざんぎょう}してもいいです。{金曜日|きんようび}はいけません。",
+  "questions": [
+   {
+    "q": "¿Qué no se puede hacer durante el «tiempo de esforzarse»?",
+    "options": [
+     "Hablar ni llamar por teléfono",
+     "Pensar ideas",
+     "Trabajar en silencio"
+    ],
+    "answer": 0,
+    "explain": "〜てはいけません expresa prohibición: {話|はな}してはいけません, {電話|でんわ}をかけてはいけません."
+   },
+   {
+    "q": "¿Cuándo se permite hacer horas extra?",
+    "options": [
+     "Todos los días",
+     "De lunes a jueves",
+     "Solo los viernes"
+    ],
+    "answer": 1,
+    "explain": "{月曜日|げつようび}から{木曜日|もくようび}まで{残業|ざんぎょう}してもいいです."
+   },
+   {
+    "q": "¿Qué hace el presidente en ese tiempo?",
+    "options": [
+     "Atiende llamadas",
+     "Sale a comer",
+     "Piensa en su oficina"
+    ],
+    "answer": 2,
+    "explain": "{社長|しゃちょう}も{社長室|しゃちょうしつ}で{考|かんが}えます."
+   }
+  ]
+ },
+ {
+  "id": "l7",
+  "block": "18-25",
+  "title": "{相撲|すもう}",
+  "text": "{相撲|すもう}を{見|み}たことがありますか。{相撲|すもう}は{日本|にほん}の{古|ふる}いスポーツです。{江戸時代|えどじだい}に、{相撲|すもう}はプロのスポーツになりました。{今|いま}、{相撲|すもう}は1{年|ねん}に6{回|かい}あります。{外国|がいこく}の{人|ひと}も{力士|りきし}になることができます。{時々|ときどき}、{小|ちい}さい{力士|りきし}が{大|おお}きい{力士|りきし}に{勝|か}ちます。",
+  "questions": [
+   {
+    "q": "¿Cuántos torneos de sumo hay al año?",
+    "options": [
+     "Seis",
+     "Dos",
+     "Doce"
+    ],
+    "answer": 0,
+    "explain": "1{年|ねん}に6{回|かい}あります."
+   },
+   {
+    "q": "¿Cuándo el sumo se hizo deporte profesional?",
+    "options": [
+     "Hace pocos años",
+     "En la época Edo",
+     "En la época Meiji"
+    ],
+    "answer": 1,
+    "explain": "{江戸時代|えどじだい}に、{相撲|すもう}はプロのスポーツになりました: になる = convertirse en."
+   },
+   {
+    "q": "¿Pueden los extranjeros ser luchadores de sumo?",
+    "options": [
+     "No, nunca",
+     "Solo en Tokio",
+     "Sí, pueden"
+    ],
+    "answer": 2,
+    "explain": "{外国|がいこく}の{人|ひと}も{力士|りきし}になることができます: ことができる expresa posibilidad."
+   }
+  ]
+ },
+ {
+  "id": "l8",
+  "block": "18-25",
+  "title": "コーヒーを{飲|の}むと",
+  "text": "コーヒーを{飲|の}むと、{元気|げんき}になります。{疲|つか}れたとき、コーヒーを{飲|の}んでから{勉強|べんきょう}をします。コーヒーを{飲|の}むと、リラックスすることができます。{熱|あつ}いコーヒーを{飲|の}むと、{体|からだ}が{温|あたた}かくなります。",
+  "questions": [
+   {
+    "q": "¿Qué pasa cuando se bebe café estando cansado?",
+    "options": [
+     "La persona recupera energía",
+     "La persona se duerme",
+     "La persona se enoja"
+    ],
+    "answer": 0,
+    "explain": "コーヒーを{飲|の}むと、{元気|げんき}になります: 〜と expresa un resultado natural."
+   },
+   {
+    "q": "¿Qué se puede hacer al beber café?",
+    "options": [
+     "Correr rápido",
+     "Relajarse",
+     "Dormir mejor"
+    ],
+    "answer": 1,
+    "explain": "リラックスすることができます."
+   },
+   {
+    "q": "¿Qué pasa con el cuerpo al beber café caliente?",
+    "options": [
+     "Se enfría",
+     "Se cansa",
+     "Se calienta"
+    ],
+    "answer": 2,
+    "explain": "{体|からだ}が{温|あたた}かくなります: い-adjetivo + くなります = volverse."
+   }
+  ]
+ },
+ {
+  "id": "l9",
+  "block": "18-25",
+  "title": "{将来|しょうらい}は…",
+  "text": "{山本|やまもと}さんは{大学|だいがく}へ{行|い}きませんでした。{働|はたら}いて、{自分|じぶん}のお{金|かね}で{外国|がいこく}へ{行|い}くと{言|い}っています。{川田|かわだ}さんは{音楽|おんがく}が{好|す}きですが、{大学|だいがく}を{出|で}なければならないと{思|おも}っています。{佐藤|さとう}さんは{両親|りょうしん}が{反対|はんたい}しても、{演劇|えんげき}をすると{言|い}いました。",
+  "questions": [
+   {
+    "q": "¿Qué hizo Yamamoto en lugar de ir a la universidad?",
+    "options": [
+     "Trabajar",
+     "Estudiar música",
+     "Viajar con sus padres"
+    ],
+    "answer": 0,
+    "explain": "{働|はたら}いて、{自分|じぶん}のお{金|かね}で{外国|がいこく}へ{行|い}くと{言|い}っています."
+   },
+   {
+    "q": "¿Qué piensa Kawada?",
+    "options": [
+     "Que debe dejar la música",
+     "Que debe terminar la universidad",
+     "Que no necesita estudiar"
+    ],
+    "answer": 1,
+    "explain": "{大学|だいがく}を{出|で}なければならないと{思|おも}っています: 〜なければならない = deber."
+   },
+   {
+    "q": "¿Qué dijo Satō?",
+    "options": [
+     "Que irá a la universidad",
+     "Que dejará el teatro",
+     "Que hará teatro aunque sus padres se opongan"
+    ],
+    "answer": 2,
+    "explain": "{両親|りょうしん}が{反対|はんたい}しても: 〜ても = aunque."
+   }
+  ]
+ }
+]

@@ -1,0 +1,298 @@
+[
+ {
+  "id": "f1",
+  "category": "Saludos y cortesía",
+  "jp": "おはようございます",
+  "romaji": "Ohayō gozaimasu",
+  "es": "Buenos días (formal)",
+  "note": "Se usa por la mañana. Con amigos o familia basta decir おはよう."
+ },
+ {
+  "id": "f2",
+  "category": "Saludos y cortesía",
+  "jp": "こんにちは",
+  "romaji": "Konnichiwa",
+  "es": "Buenas tardes",
+  "note": "Saludo general durante el día. Se escribe こんにちは, pero se pronuncia «konnichiwa»."
+ },
+ {
+  "id": "f3",
+  "category": "Saludos y cortesía",
+  "jp": "こんばんは",
+  "romaji": "Konbanwa",
+  "es": "Buenas noches (al saludar)",
+  "note": "Se usa al encontrarse con alguien al caer la tarde o por la noche."
+ },
+ {
+  "id": "f4",
+  "category": "Saludos y cortesía",
+  "jp": "おやすみなさい",
+  "romaji": "Oyasumi nasai",
+  "es": "Buenas noches (al irse a dormir)",
+  "note": "Solo al despedirse para dormir. Entre amigos: おやすみ."
+ },
+ {
+  "id": "f5",
+  "category": "Saludos y cortesía",
+  "jp": "ありがとうございます",
+  "romaji": "Arigatō gozaimasu",
+  "es": "Muchas gracias",
+  "note": "Forma cortés. Para algo que ya pasó se dice ありがとうございました."
+ },
+ {
+  "id": "f6",
+  "category": "Saludos y cortesía",
+  "jp": "どういたしまして",
+  "romaji": "Dō itashimashite",
+  "es": "De nada",
+  "note": "Respuesta habitual a ありがとうございます."
+ },
+ {
+  "id": "f7",
+  "category": "Saludos y cortesía",
+  "jp": "すみません",
+  "romaji": "Sumimasen",
+  "es": "Disculpe / Con permiso",
+  "note": "Sirve para llamar la atención, pedir perdón por algo leve o agradecer con discreción."
+ },
+ {
+  "id": "f8",
+  "category": "Saludos y cortesía",
+  "jp": "ごめんなさい",
+  "romaji": "Gomen nasai",
+  "es": "Perdón / Lo siento",
+  "note": "Disculpa sincera y más personal que すみません."
+ },
+ {
+  "id": "f9",
+  "category": "Saludos y cortesía",
+  "jp": "はじめまして",
+  "romaji": "Hajimemashite",
+  "es": "Mucho gusto (al conocer a alguien)",
+  "note": "Se dice al presentarse por primera vez, y luego se da el nombre."
+ },
+ {
+  "id": "f10",
+  "category": "Saludos y cortesía",
+  "jp": "よろしくお{願|ねが}いします",
+  "romaji": "Yoroshiku onegai shimasu",
+  "es": "Encantado/a, cuento con su apoyo",
+  "note": "Cierra una presentación y pide buena disposición para trabajar o convivir."
+ },
+ {
+  "id": "f11",
+  "category": "Saludos y cortesía",
+  "jp": "さようなら",
+  "romaji": "Sayōnara",
+  "es": "Adiós",
+  "note": "Despedida algo definitiva. Entre conocidos es más común じゃ、またね."
+ },
+ {
+  "id": "f12",
+  "category": "Saludos y cortesía",
+  "jp": "お{元気|げんき}ですか",
+  "romaji": "Ogenki desu ka",
+  "es": "¿Cómo está?",
+  "note": "Se pregunta a alguien a quien no ves desde hace tiempo."
+ },
+ {
+  "id": "f13",
+  "category": "Salón de clases",
+  "jp": "{入|はい}ってもいいですか",
+  "romaji": "Haitte mo ii desu ka",
+  "es": "¿Puedo pasar?",
+  "note": "Pide permiso con 〜てもいいですか antes de entrar al salón."
+ },
+ {
+  "id": "f14",
+  "category": "Salón de clases",
+  "jp": "トイレに{行|い}ってもいいですか",
+  "romaji": "Toire ni itte mo ii desu ka",
+  "es": "¿Puedo ir al baño?",
+  "note": "Se usa tal cual para pedir permiso al profesor."
+ },
+ {
+  "id": "f15",
+  "category": "Salón de clases",
+  "jp": "わかりません",
+  "romaji": "Wakarimasen",
+  "es": "No entiendo",
+  "note": "Forma negativa de わかります."
+ },
+ {
+  "id": "f16",
+  "category": "Salón de clases",
+  "jp": "わかりました",
+  "romaji": "Wakarimashita",
+  "es": "Entiendo / Entendido",
+  "note": "Se dice después de recibir una explicación o una indicación."
+ },
+ {
+  "id": "f17",
+  "category": "Salón de clases",
+  "jp": "もう{一度|いちど}お{願|ねが}いします",
+  "romaji": "Mō ichido onegai shimasu",
+  "es": "Una vez más, por favor",
+  "note": "Para pedir que repitan lo que dijeron."
+ },
+ {
+  "id": "f18",
+  "category": "Salón de clases",
+  "jp": "もっとゆっくりお{願|ねが}いします",
+  "romaji": "Motto yukkuri onegai shimasu",
+  "es": "Más despacio, por favor",
+  "note": "Útil cuando el profesor habla demasiado rápido."
+ },
+ {
+  "id": "f19",
+  "category": "Salón de clases",
+  "jp": "これはどういう{意味|いみ}ですか",
+  "romaji": "Kore wa dōiu imi desu ka",
+  "es": "¿Qué significa esto?",
+  "note": "Se señala una palabra o frase mientras se pregunta."
+ },
+ {
+  "id": "f20",
+  "category": "Salón de clases",
+  "jp": "{日本語|にほんご}で{何|なん}と{言|い}いますか",
+  "romaji": "Nihongo de nan to iimasu ka",
+  "es": "¿Cómo se dice en japonés?",
+  "note": "Antepón la palabra en español: 「gracias」は{日本語|にほんご}で{何|なん}と{言|い}いますか."
+ },
+ {
+  "id": "f21",
+  "category": "Salón de clases",
+  "jp": "{質問|しつもん}があります",
+  "romaji": "Shitsumon ga arimasu",
+  "es": "Tengo una pregunta",
+  "note": "Se dice antes de plantear la duda."
+ },
+ {
+  "id": "f22",
+  "category": "Vida cotidiana",
+  "jp": "ちょっと{待|ま}ってください",
+  "romaji": "Chotto matte kudasai",
+  "es": "Un momento, por favor",
+  "note": "Forma cortés de pedir que esperen."
+ },
+ {
+  "id": "f23",
+  "category": "Vida cotidiana",
+  "jp": "お{願|ねが}いします",
+  "romaji": "Onegai shimasu",
+  "es": "Por favor (al pedir algo)",
+  "note": "Se añade después de lo que pides: コーヒーをお{願|ねが}いします."
+ },
+ {
+  "id": "f24",
+  "category": "Vida cotidiana",
+  "jp": "{大丈夫|だいじょうぶ}です",
+  "romaji": "Daijōbu desu",
+  "es": "Está bien / No hay problema",
+  "note": "También sirve para rechazar algo con educación."
+ },
+ {
+  "id": "f25",
+  "category": "Vida cotidiana",
+  "jp": "いってきます",
+  "romaji": "Ittekimasu",
+  "es": "Ya me voy (y vuelvo)",
+  "note": "Se dice al salir de casa o de la oficina."
+ },
+ {
+  "id": "f26",
+  "category": "Vida cotidiana",
+  "jp": "いってらっしゃい",
+  "romaji": "Itterasshai",
+  "es": "Que te vaya bien",
+  "note": "Respuesta a いってきます de quien se queda."
+ },
+ {
+  "id": "f27",
+  "category": "Vida cotidiana",
+  "jp": "ただいま",
+  "romaji": "Tadaima",
+  "es": "Ya regresé",
+  "note": "Se dice al llegar a casa."
+ },
+ {
+  "id": "f28",
+  "category": "Vida cotidiana",
+  "jp": "おかえりなさい",
+  "romaji": "Okaeri nasai",
+  "es": "Bienvenido de vuelta",
+  "note": "Respuesta a ただいま. Informal: おかえり."
+ },
+ {
+  "id": "f29",
+  "category": "Vida cotidiana",
+  "jp": "また{明日|あした}",
+  "romaji": "Mata ashita",
+  "es": "Hasta mañana",
+  "note": "Despedida entre compañeros que se verán al día siguiente."
+ },
+ {
+  "id": "f30",
+  "category": "Vida cotidiana",
+  "jp": "どうぞ",
+  "romaji": "Dōzo",
+  "es": "Adelante / Por favor (al ofrecer)",
+  "note": "Se dice al ofrecer algo, ceder el paso o invitar a pasar."
+ },
+ {
+  "id": "f31",
+  "category": "Tiendas y comida",
+  "jp": "いただきます",
+  "romaji": "Itadakimasu",
+  "es": "Buen provecho (antes de comer)",
+  "note": "Se dice con las manos juntas antes de empezar a comer."
+ },
+ {
+  "id": "f32",
+  "category": "Tiendas y comida",
+  "jp": "ごちそうさまでした",
+  "romaji": "Gochisōsama deshita",
+  "es": "Gracias por la comida",
+  "note": "Se dice al terminar de comer, también a quien cocinó o invitó."
+ },
+ {
+  "id": "f33",
+  "category": "Tiendas y comida",
+  "jp": "これはいくらですか",
+  "romaji": "Kore wa ikura desu ka",
+  "es": "¿Cuánto cuesta esto?",
+  "note": "Se señala el producto mientras se pregunta."
+ },
+ {
+  "id": "f34",
+  "category": "Tiendas y comida",
+  "jp": "お{会計|かいけい}をお{願|ねが}いします",
+  "romaji": "Okaikei o onegai shimasu",
+  "es": "La cuenta, por favor",
+  "note": "Se dice en restaurantes o cafeterías al terminar."
+ },
+ {
+  "id": "f35",
+  "category": "Tiendas y comida",
+  "jp": "いらっしゃいませ",
+  "romaji": "Irasshaimase",
+  "es": "Bienvenido (lo dice el personal)",
+  "note": "Lo escucharás al entrar a tiendas y restaurantes; no se responde."
+ },
+ {
+  "id": "f36",
+  "category": "Tiendas y comida",
+  "jp": "これをください",
+  "romaji": "Kore o kudasai",
+  "es": "Deme esto, por favor",
+  "note": "Para pedir un producto o un plato."
+ },
+ {
+  "id": "f37",
+  "category": "Tiendas y comida",
+  "jp": "{水|みず}をお{願|ねが}いします",
+  "romaji": "Mizu o onegai shimasu",
+  "es": "Agua, por favor",
+  "note": "Sirve para pedir cualquier bebida cambiando la palabra."
+ }
+]
